@@ -436,8 +436,9 @@ def mac_wheels(Map args){
                             ]}
                         )
                     }
-                        stage("Universal2 Wheel: Python ${pythonVersion}"){
-                            Utils.markStageSkippedForConditional("Universal2 Wheel: Python ${pythonVersion}")
+                    def universalStageName = "Universal2 Wheel: Python ${pythonVersion}"
+                        stage(universalStageName){
+                            Utils.markStageSkippedForConditional(universalStageName)
 //                 Universal Wheels are not possible with the current method until
 //                 https://github.com/matthew-brett/delocate/issues/279 is addressed
                         }
