@@ -676,7 +676,7 @@ def testWindowsSdist(jobParams, supported_versions){
                                                     checkout scm
                                                     withEnv([
                                                       "TESSDATA_PREFIX=${WORKSPACE}/tessdata",
-                                                      "SAMPLES_PATH=${WORKSPACE}/testdata"
+                                                      "SAMPLES_PATH=${WORKSPACE}/testdata",
                                                     ]){
                                                         unstash 'python sdist'
                                                         unstash 'testdata'
